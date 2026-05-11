@@ -1,0 +1,35 @@
+Fuzzy Rules Extracted from Tri-Layer Framework
+============================================================
+
+<layer2_fuzzy.rule_engine.FuzzyRule object at 0x117177d90>
+<layer2_fuzzy.rule_engine.FuzzyRule object at 0x12142ac50>
+<layer2_fuzzy.rule_engine.FuzzyRule object at 0x12142ae50>
+<layer2_fuzzy.rule_engine.FuzzyRule object at 0x12142b050>
+<layer2_fuzzy.rule_engine.FuzzyRule object at 0x12142b250>
+<layer2_fuzzy.rule_engine.FuzzyRule object at 0x12142b410>
+<layer2_fuzzy.rule_engine.FuzzyRule object at 0x12142b5d0>
+<layer2_fuzzy.rule_engine.FuzzyRule object at 0x12142b7d0>
+<layer2_fuzzy.rule_engine.FuzzyRule object at 0x12142b990>
+<layer2_fuzzy.rule_engine.FuzzyRule object at 0x12142bb10>
+<layer2_fuzzy.rule_engine.FuzzyRule object at 0x12142bcd0>
+<layer2_fuzzy.rule_engine.FuzzyRule object at 0x12142bed0>
+<layer2_fuzzy.rule_engine.FuzzyRule object at 0x12142c090>
+<layer2_fuzzy.rule_engine.FuzzyRule object at 0x12142c250>
+<layer2_fuzzy.rule_engine.FuzzyRule object at 0x12142c3d0>
+<layer2_fuzzy.rule_engine.FuzzyRule object at 0x12142c5d0>
+<layer2_fuzzy.rule_engine.FuzzyRule object at 0x12142c850>
+<layer2_fuzzy.rule_engine.FuzzyRule object at 0x12142c9d0>
+<layer2_fuzzy.rule_engine.FuzzyRule object at 0x12142cc10>
+<layer2_fuzzy.rule_engine.FuzzyRule object at 0x12142cdd0>
+<layer2_fuzzy.rule_engine.FuzzyRule object at 0x12142cf90>
+<layer2_fuzzy.rule_engine.FuzzyRule object at 0x12142d110>
+<layer2_fuzzy.rule_engine.FuzzyRule object at 0x12142d310>
+<layer2_fuzzy.rule_engine.FuzzyRule object at 0x12142d510>
+<layer2_fuzzy.rule_engine.FuzzyRule object at 0x12142d710>
+<layer2_fuzzy.rule_engine.FuzzyRule object at 0x12142d810>
+<layer2_fuzzy.rule_engine.FuzzyRule object at 0x12142d950>
+<layer2_fuzzy.rule_engine.FuzzyRule object at 0x12142db10>
+<layer2_fuzzy.rule_engine.FuzzyRule object at 0x12142dc90>
+<layer2_fuzzy.rule_engine.FuzzyRule object at 0x12142de50>
+<layer2_fuzzy.rule_engine.FuzzyRule object at 0x12142dfd0>
+<layer2_fuzzy.rule_engine.FuzzyRule object at 0x12142e190>

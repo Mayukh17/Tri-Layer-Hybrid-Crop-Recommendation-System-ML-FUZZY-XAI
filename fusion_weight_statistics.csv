@@ -1,0 +1,7 @@
+Metric,Value
+Minimum Alpha (Fusion Weight),0.18579943971020466
+Maximum Alpha (Fusion Weight),0.6417408078668384
+Average Alpha (Fusion Weight),0.6244434164600203
+Std Deviation,0.043833118099453124
+Samples with Alpha > 0.7 (ML Trusted),0.0
+Samples with Alpha < 0.5 (Fuzzy Trusted),6.0
